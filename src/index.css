@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  display: flex;
+  background-color:black;
+  place-items: center;
+  position:relative;
+  /* min-width: 320px; */
+  /* min-height: 100vh; */
+  /* margin-left: 600px; */
+}
+
+.heading{
+  color:green;
+  position:absolute;
+  margin-left:40px;
+  margin-top:80px;
+
+}
+
+.image{
+  border-radius:10px;
+  position:absolute;
+  margin-left:1000px;
+  margin-top:-200px;
+  width:250px;
+  height:250px;
+}
+
+.About{
+  color:white;
+  position:absolute;
+  margin-left:40px;
+  margin-top:200px;
+}
+
+.skills{
+  color: teal;
+
+  margin-left:40px;
+  margin-top:420px;
+  font-size:20px;
+  
+}
+
+.bgco{
+  
+  background-color:cyan;
+  padding:10px 10px;
+  color:black;
+  border-radius:10px;
+  font-size:20px;
+  
+}
+.maindiv{
+  display:flex;
+}
+.project{
+  color: teal;
+  margin-left:700px;
+  margin-top:420px;
+  font-size:20px;
+}
